@@ -1,0 +1,403 @@
+{
+  "title": "Crux of the Four Vedas (Chaturveda)",
+  "subtitle": "20,335 Mantras Across Rigveda, Yajurveda, Samaveda & Atharvaveda · 32 Languages",
+  "languages": [
+    {
+      "code": "sa",
+      "gt": "sa",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Sanskrit",
+      "native": "संस्कृतम्",
+      "essence": "एकं सद्विप्रा बहुधा वदन्ति — सत्यम्, ऋतम्, यज्ञः, विश्वबन्धुत्वं च वेदानां मूलतत्त्वम्।"
+    },
+    {
+      "code": "hi",
+      "gt": "hi",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Hindi",
+      "native": "हिन्दी",
+      "essence": "चारों वेदों का सार यह है कि परम सत्य एक है जिसे ज्ञानी अनेक नामों से पुकारते हैं; ब्रह्माण्डीय नियम (ऋत), निःस्वार्थ यज्ञ, प्रकृति-समरसता और समग्र कल्याण ही जीवन का मार्ग है।"
+    },
+    {
+      "code": "bn",
+      "gt": "bn",
+      "group": "indian",
+      "script": "bengali",
+      "name": "Bengali",
+      "native": "বাংলা",
+      "essence": "চার বেদের মূল কথা হলো পরম সত্য এক, জ্ঞানীরা তাকে বহু নামে ডাকেন; বিশ্বজনীন শৃঙ্খলা (ঋত), নিঃস্বার্থ যজ্ঞ, প্রকৃতির সাথে সামঞ্জস্য এবং বিশ্বকল্যাণই জীবনের পথ।"
+    },
+    {
+      "code": "mr",
+      "gt": "mr",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Marathi",
+      "native": "मराठी",
+      "essence": "चारही वेदांचे सार असे की परम सत्य एकच आहे, ज्याला ज्ञानी अनेक नावांनी संबोधतात; विश्वनियम (ऋत), निःस्वार्थ यज्ञ, निसर्गसमरसता आणि विश्वकल्याण हाच खरा धर्म आहे."
+    },
+    {
+      "code": "te",
+      "gt": "te",
+      "group": "indian",
+      "script": "telugu",
+      "name": "Telugu",
+      "native": "తెలుగు",
+      "essence": "నాలుగు వేదాల సారం: పరమ సత్యం ఒక్కటే, జ్ఞానులు దానిని అనేక పేర్లతో పిలుస్తారు; విశ్వధర్మం (ఋతం), నిస్వార్థ యజ్ఞం, ప్రకృతితో సామరస్యం మరియు లోకకళ్యాణమే జీవన మార్గం."
+    },
+    {
+      "code": "ta",
+      "gt": "ta",
+      "group": "indian",
+      "script": "tamil",
+      "name": "Tamil",
+      "native": "தமிழ்",
+      "essence": "நான்கு வேதங்களின் சாரம்: பரம சத்தியம் ஒன்றே, அறிஞர்கள் அதனைப் பல பெயர்களில் அழைக்கின்றனர்; பிரபஞ்ச ஒழுங்கு (ருதம்), தன்னலமற்ற வேள்வி, இயற்கையோடு இயைந்த வாழ்வு மற்றும் உலக நலமே அறவழி."
+    },
+    {
+      "code": "gu",
+      "gt": "gu",
+      "group": "indian",
+      "script": "gujarati",
+      "name": "Gujarati",
+      "native": "ગુજરાતી",
+      "essence": "ચારેય વેદોનો સાર એ છે કે પરમ સત્ય એક જ છે, જેને જ્ઞાનીઓ અનેક નામોથી ઓળખે છે; બ્રહ્માંડીય નિયમ (ઋત), નિઃસ્વાર્થ યજ્ઞ, પ્રકૃતિ સાથે સંવાદિતા અને વિશ્વકલ્યાણ એ જ જીવનનો માર્ગ છે."
+    },
+    {
+      "code": "ur",
+      "gt": "ur",
+      "group": "indian",
+      "script": "iast",
+      "name": "Urdu",
+      "native": "اردو",
+      "essence": "چاروں ویدوں کا خلاصہ یہ ہے کہ اصل حقیقت ایک ہی ہے جسے اہلِ علم مختلف ناموں سے پکارتے ہیں؛ کائناتی نظام (رِت)، بے غرض خدمت، فطرت سے ہم آہنگی اور عالمی فلاح ہی زندگی کی راہ ہے۔"
+    },
+    {
+      "code": "kn",
+      "gt": "kn",
+      "group": "indian",
+      "script": "kannada",
+      "name": "Kannada",
+      "native": "ಕನ್ನಡ",
+      "essence": "ನಾಲ್ಕು ವೇದಗಳ ಸಾರವೆಂದರೆ ಪರಮ ಸತ್ಯವು ಒಂದೇ ಆಗಿದೆ, ಜ್ಞಾನಿಗಳು ಅದನ್ನು ಹಲವು ಹೆಸರುಗಳಿಂದ ಕರೆಯುತ್ತಾರೆ; ವಿಶ್ವನಿಯಮ (ಋತ), ನಿಸ್ವಾರ್ಥ ಯಜ್ಞ, ಪ್ರಕೃತಿಯೊಂದಿಗೆ ಸಾಮರಸ್ಯ ಮತ್ತು ಲೋಕಕಲ್ಯಾಣವೇ ಜೀವನದ ದಾರಿ."
+    },
+    {
+      "code": "or",
+      "gt": "or",
+      "group": "indian",
+      "script": "odia",
+      "name": "Odia",
+      "native": "ଓଡ଼ିଆ",
+      "essence": "ଚାରି ବେଦର ସାରମର୍ମ ହେଉଛି ପରମ ସତ୍ୟ ଏକ, ଜ୍ଞାନୀମାନେ ତାହାକୁ ବିଭିନ୍ନ ନାମରେ ଡାକନ୍ତି; ବିଶ୍ୱନିୟମ (ଋତ), ନିଃସ୍ୱାର୍ଥ ଯଜ୍ଞ, ପ୍ରକୃତି ସହିତ ସମନ୍ୱୟ ଏବଂ ବିଶ୍ୱକଲ୍ୟାଣ ହିଁ ଜୀବନର ପଥ।"
+    },
+    {
+      "code": "ml",
+      "gt": "ml",
+      "group": "indian",
+      "script": "malayalam",
+      "name": "Malayalam",
+      "native": "മലയാളം",
+      "essence": "നാല് വേദങ്ങളുടെയും സാരം ഇതാണ്: പരമസത്യം ഒന്നേയുള്ളൂ, ജ്ഞാനികൾ അതിനെ പല പേരുകളിൽ വിളിക്കുന്നു; പ്രപഞ്ചക്രമം (ഋതം), നിസ്വാർത്ഥ യജ്ഞം, പ്രകൃതിയുമായുള്ള പൊരുത്തം, ലോകക്ഷേമം എന്നിവയാണ് ജീവിതമാർഗ്ഗം."
+    },
+    {
+      "code": "pa",
+      "gt": "pa",
+      "group": "indian",
+      "script": "gurmukhi",
+      "name": "Punjabi",
+      "native": "ਪੰਜਾਬੀ",
+      "essence": "ਚਾਰਾਂ ਵੇਦਾਂ ਦਾ ਸਾਰ ਇਹ ਹੈ ਕਿ ਪਰਮ ਸੱਚ ਇੱਕ ਹੈ ਜਿਸ ਨੂੰ ਗਿਆਨੀ ਅਨੇਕ ਨਾਵਾਂ ਨਾਲ ਪੁਕਾਰਦੇ ਹਨ; ਬ੍ਰਹਿਮੰਡੀ ਨਿਯਮ (ਰਿਤ), ਨਿਸ਼ਕਾਮ ਯੱਗ, ਕੁਦਰਤ ਨਾਲ ਸਾਂਝ ਅਤੇ ਸਰਬੱਤ ਦਾ ਭਲਾ ਹੀ ਜੀਵਨ ਦਾ ਰਾਹ ਹੈ।"
+    },
+    {
+      "code": "as",
+      "gt": "as",
+      "group": "indian",
+      "script": "bengali",
+      "name": "Assamese",
+      "native": "অসমীয়া",
+      "essence": "চাৰিওটা বেদৰ সাৰমৰ্ম হ'ল পৰম সত্য এক, জ্ঞানীসকলে তাক বহু নামেৰে মাতে; বিশ্বজনীন শৃংখলা (ঋত), নিঃস্বাৰ্থ যজ্ঞ, প্ৰকৃতিৰ সৈতে সমন্বয় আৰু বিশ্বকল্যাণেই জীৱনৰ পথ।"
+    },
+    {
+      "code": "mai",
+      "gt": "mai",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Maithili",
+      "native": "मैथिली",
+      "essence": "चारू वेदक सार ई अछि जे परम सत्य एकहि अछि जकरा ज्ञानी लोकनि अनेक नाम सँ बजैत छथि; ब्रह्माण्डीय नियम (ऋत), निःस्वार्थ यज्ञ, प्रकृति-समरसता आ लोककल्याण जीवनक मार्ग अछि।"
+    },
+    {
+      "code": "ks",
+      "gt": "hi",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Kashmiri",
+      "native": "कॉशुर",
+      "essence": "च्वन वेदन हुन्द सार छु ज़ि परम सत्य छु अकुय, यिथ आलिम वार्याह नावन सॅत्य बुलावनान छि; क़ायनातुक नियम (ऋत), निःस्वार्थ यज्ञ तॖ संसारुक भलाइ छु ज़िन्दगी हुन्द वथ।"
+    },
+    {
+      "code": "kok",
+      "gt": "gom",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Konkani",
+      "native": "कोंकणी",
+      "essence": "चारूय वेदांचो सार असो की परम सत्य एकूच आसा, जाका ज्ञानी वेगवेगळ्या नांवांनी वळखतात; विश्वनियम (ऋत), निःस्वार्थ यज्ञ, निसर्गाकडेन एकरूपता आनी लोककल्याण होच खरो मार्ग आसा."
+    },
+    {
+      "code": "mni",
+      "gt": "mni-Mtei",
+      "group": "indian",
+      "script": "bengali",
+      "name": "Manipuri",
+      "native": "মৈতৈলোন্",
+      "essence": "বেদ মরিমক্কী মরুওইবা ৱাখল্লোনদি অশেংবা অচুম্বা অদু অমখক্তনি, লৌশিং লৈবশিংনা মদুবু তোঙান-তোঙানবা মিং কয়াদা কৌই; মালেমগী কাংলোন (ঋত), কত্থোকপা অমসুং মীওইবগী য়াইফবনা পুন্সিগী লম্বীনি।"
+    },
+    {
+      "code": "ne",
+      "gt": "ne",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Nepali",
+      "native": "नेपाली",
+      "essence": "चारै वेदहरूको सार यो हो कि परम सत्य एउटै छ जसलाई ज्ञानीहरूले अनेक नामले पुकार्छन्; ब्रह्माण्डीय नियम (ऋत), निःस्वार्थ यज्ञ, प्रकृति-समरसता र विश्वकल्याण नै जीवनको मार्ग हो।"
+    },
+    {
+      "code": "brx",
+      "gt": "hi",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Bodo",
+      "native": "बड़ो",
+      "essence": "मोब्रै बेदनि गुदि बाथ्राया जाबाय थार सैथोआ मोनसेल', जोंखौ गियानगोनांफोरा गुबुन गुबुन मुंजों गाबज्रियो; मुलुगनि नेम (ऋत), स्वार्थगैयै यज्ञ आरो गासैनिबो मोजां खालामनायानो जिउनि लामा।"
+    },
+    {
+      "code": "doi",
+      "gt": "doi",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Dogri",
+      "native": "डोगरी",
+      "essence": "चारें वेदें दा सार एह् ऐ जे परम सत्य इक गै ऐ जिसगी ज्ञानी मते नांएं कन्नै सद्ददे न; ब्रह्माण्डी नियम (ऋत), निःस्वार्थ यज्ञ, प्रकृति कन्नै मेल ते विश्व-भलाई गै जीवन दा राह् ऐ।"
+    },
+    {
+      "code": "sat",
+      "gt": "hi",
+      "group": "indian",
+      "script": "iast",
+      "name": "Santhali",
+      "native": "ᱥᱟᱱᱛᱟᱲᱤ",
+      "essence": "Ponea Veda-renak asol katha do hoyok kana je sari satya do mit-tan gea, jaha do giyani hor ko ayma nutum te ko hoho-a; dharti niyam (Rita), bhalai kam ar somaj kalyan ge jiwon hor kana."
+    },
+    {
+      "code": "sd",
+      "gt": "sd",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Sindhi",
+      "native": "سنڌي / सिन्धी",
+      "essence": "چئني ويدن جو تت هي آهي ته اعليٰ سچائي هڪ ئي آهي جنهن کي عالم مختلف نالن سان سڏين ٿا؛ ڪائناتي نظام (رت)، بي غرض يگيه، فطرت سان هم آهنگي ۽ عالمي ڀلائي ئي زندگيءَ جو رستو آهي."
+    },
+    {
+      "code": "en",
+      "gt": "en",
+      "group": "world",
+      "script": "iast",
+      "name": "English",
+      "native": "English",
+      "essence": "The essence of the Four Vedas is that Truth is One though the wise call it by many names (Ekam Sat Vipra Bahudha Vadanti); living in harmony with cosmic order (Rta), selfless offering (Yajna), reverence for nature, and universal goodwill is the highest path."
+    },
+    {
+      "code": "es",
+      "gt": "es",
+      "group": "world",
+      "script": "iast",
+      "name": "Spanish",
+      "native": "Español",
+      "essence": "La esencia de los Cuatro Vedas es que la Verdad es Una, aunque los sabios la llamen por muchos nombres; vivir en armonía con el orden cósmico (Rta), la ofrenda desinteresada, la reverencia por la naturaleza y el bien universal es el camino supremo."
+    },
+    {
+      "code": "fr",
+      "gt": "fr",
+      "group": "world",
+      "script": "iast",
+      "name": "French",
+      "native": "Français",
+      "essence": "L'essence des Quatre Védas est que la Vérité est Une, bien que les sages l'appellent de nombreux noms ; vivre en harmonie avec l'ordre cosmique (Rta), l'offrande désintéressée, le respect de la nature et le bien universel est la voie suprême."
+    },
+    {
+      "code": "de",
+      "gt": "de",
+      "group": "world",
+      "script": "iast",
+      "name": "German",
+      "native": "Deutsch",
+      "essence": "Die Essenz der Vier Veden ist, dass die Wahrheit Eine ist, auch wenn die Weisen sie mit vielen Namen nennen; im Einklang mit der kosmischen Ordnung (Rta), selbstloser Hingabe, Ehrfurcht vor der Natur und universellem Wohl zu leben, ist der höchste Weg."
+    },
+    {
+      "code": "zh",
+      "gt": "zh-CN",
+      "group": "world",
+      "script": "iast",
+      "name": "Chinese (Mandarin)",
+      "native": "中文",
+      "essence": "四吠陀的精髓在于：真理唯有一体，智者以诸名称之；顺应宇宙秩序（Rta）、无私奉献（Yajna）、敬畏自然与普世和谐乃是人生的最高之道。"
+    },
+    {
+      "code": "ja",
+      "gt": "ja",
+      "group": "world",
+      "script": "iast",
+      "name": "Japanese",
+      "native": "日本語",
+      "essence": "四ヴェーダの本質は、真理は唯一であり賢者はそれを多くの名で呼ぶという教えにあります。宇宙の秩序（リタ）、無私の捧げ（ヤジュニャ）、自然への畏敬、そして万物の調和こそが最高の道です。"
+    },
+    {
+      "code": "ar",
+      "gt": "ar",
+      "group": "world",
+      "script": "iast",
+      "name": "Arabic",
+      "native": "العربية",
+      "essence": "جوهر الفيدا الأربعة هو أن الحقيقة واحدة وإن سماها الحكماء بأسماء متعددة؛ والعيش في انسجام مع النظام الكوني (ريتا)، والعطاء غير الأناني، واحترام الطبيعة، والخير الشامل هو الطريق الأسمى."
+    },
+    {
+      "code": "ru",
+      "gt": "ru",
+      "group": "world",
+      "script": "iast",
+      "name": "Russian",
+      "native": "Русский",
+      "essence": "Суть Четырёх Вед в том, что Истина едина, хотя мудрецы называют её многими именами; жизнь в гармонии с космическим порядком (Рита), бескорыстное служение, почитание природы и всеобщее благо — высший путь."
+    },
+    {
+      "code": "pt",
+      "gt": "pt",
+      "group": "world",
+      "script": "iast",
+      "name": "Portuguese",
+      "native": "Português",
+      "essence": "A essência dos Quatro Vedas é que a Verdade é Uma, embora os sábios a chamem por muitos nomes; viver em harmonia com a ordem cósmica (Rta), a oferenda altruísta, a reverência pela natureza e o bem universal é o caminho supremo."
+    },
+    {
+      "code": "ko",
+      "gt": "ko",
+      "group": "world",
+      "script": "iast",
+      "name": "Korean",
+      "native": "한국어",
+      "essence": "사(四) 베다의 핵심은 진리는 하나이나 현자들은 그것을 여러 이름으로 부른다는 데 있습니다. 우주적 질서(리타), 이타적 헌신(야즈냐), 자연에 대한 경외, 그리고 보편적 조화가 최고의 길입니다."
+    }
+  ],
+  "four_vedas": [
+    {
+      "id": "rigveda",
+      "title": "Rigveda (ऋग्वेदः)",
+      "structure": "10 Mandalas · 1,028 Suktas · 10,552 Mantras",
+      "role": "Veda of Hymns & Cosmic Praise",
+      "crux": "Oldest Vedic scripture: celebrates cosmic order (Rta), the unity of Truth ('Ekam Sat Vipra Bahudha Vadanti'), luminous inquiry (Nasadiya Sukta), Gayatri Mantra, and universal harmony (Samjnana Sukta)."
+    },
+    {
+      "id": "yajurveda",
+      "title": "Yajurveda (शुक्ल यजुर्वेदः)",
+      "structure": "40 Adhyayas · 1,975 Mantras (Madhyandina)",
+      "role": "Veda of Sacred Action & Yajna",
+      "crux": "Transforms every action into conscious offering (Yajna); includes the Shiva Sankalpa Sukta ('May my mind resolve on what is auspicious'), Shanti Patha, Rudram, and concludes with the Isha Upanishad (Adhyaya 40)."
+    },
+    {
+      "id": "samaveda",
+      "title": "Samaveda (सामवेदः)",
+      "structure": "Purvarchika & Uttararchika · 1,875 Mantras (Kauthuma)",
+      "role": "Veda of Sacred Melody & Chant",
+      "crux": "The musical fountainhead of Indian classical music (Gandharva Veda): sets Vedic mantras to sacred tonal cadence so devotion and contemplation unite through sound."
+    },
+    {
+      "id": "atharvaveda",
+      "title": "Atharvaveda (अथर्ववेदः)",
+      "structure": "20 Kandas · 731 Suktas · 5,933 Mantras (Shaunaka)",
+      "role": "Veda of Everyday Life, Healing & Peace",
+      "crux": "Root of Ayurveda and ecological reverence: features the celebrated Prithivi Sukta ('The Earth is my mother, I am her child' — 12.1.12), hymns for longevity, mental peace, harmony, and civic well-being."
+    }
+  ],
+  "landmark_hymns": [
+    {
+      "veda": "rigveda",
+      "sec": "1",
+      "ref": "1.1.1",
+      "title": "Agni Sukta (Opening Mantra)",
+      "note": "The very first mantra of the Rigveda invoking Agni, the radiant priest of cosmic offering."
+    },
+    {
+      "veda": "rigveda",
+      "sec": "1",
+      "ref": "1.164.46",
+      "title": "Ekam Sat Vipra Bahudha Vadanti",
+      "note": "Truth is One; the wise call it by many names."
+    },
+    {
+      "veda": "rigveda",
+      "sec": "3",
+      "ref": "3.62.10",
+      "title": "Gayatri Mantra (Savitri)",
+      "note": "Universal prayer for the illumination of the intellect by the radiant light of Savitr."
+    },
+    {
+      "veda": "rigveda",
+      "sec": "10",
+      "ref": "10.90.1",
+      "title": "Purusha Sukta",
+      "note": "Vision of the Cosmic Being pervading all creation and transcending it."
+    },
+    {
+      "veda": "rigveda",
+      "sec": "10",
+      "ref": "10.129.1",
+      "title": "Nasadiya Sukta (Hymn of Creation)",
+      "note": "Profound philosophical wonder at the origin of existence before being and non-being."
+    },
+    {
+      "veda": "rigveda",
+      "sec": "10",
+      "ref": "10.191.2",
+      "title": "Samjnana Sukta (Unity Hymn)",
+      "note": "Closing hymn of the Rigveda: 'Walk together, speak together, let your minds be in harmony.'"
+    },
+    {
+      "veda": "yajurveda",
+      "sec": "34",
+      "ref": "34.1",
+      "title": "Shiva Sankalpa Sukta",
+      "note": "Prayer that the far-ranging, radiant mind be filled with noble and auspicious resolve."
+    },
+    {
+      "veda": "yajurveda",
+      "sec": "36",
+      "ref": "36.17",
+      "title": "Vedic Shanti Mantra (Dyauh Shanti)",
+      "note": "Universal invocation of peace in sky, space, earth, waters, herbs, and all beings."
+    },
+    {
+      "veda": "yajurveda",
+      "sec": "40",
+      "ref": "40.1",
+      "title": "Isha Vasya (Adhyaya 40)",
+      "note": "The entire Isha Upanishad forms the closing chapter of the Shukla Yajurveda."
+    },
+    {
+      "veda": "samaveda",
+      "sec": "purvarchika",
+      "ref": "Pur.1",
+      "title": "Samaveda Opening Chant",
+      "note": "Sacred accented invocation of Agni set to traditional Sama musical notation."
+    },
+    {
+      "veda": "atharvaveda",
+      "sec": "12",
+      "ref": "12.1.12",
+      "title": "Prithivi Sukta (Hymn to Earth)",
+      "note": "'Mata Bhumih Putro Aham Prithivyah' — The Earth is my mother, I am her child."
+    }
+  ]
+}
